@@ -39,7 +39,7 @@ When the reader has completed this journey, they will understand how to:
 * Create a front-end application to interface with the client and start consuming your deployed model.
 
 # Flow
-![](doc/source/images/architecture.png)
+![](https://github.com/IBM/customer-churn-prediction/blob/master/doc/source/images/architecture.png)
 
 1. Understand the business problem.
 2. Load the provided notebook into the Watson Studio platform.
