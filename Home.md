@@ -61,5 +61,13 @@ When the reader has completed this journey, they will understand how to:
 * [NodeJS](https://nodejs.org/): A JavaScript runtime built on Chrome's V8 JavaScript engine, used for building full stack Javascript web applications.
 * [ExpressJS](https://expressjs.com/): A minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications.
 
+# Blog
+In today's world, all businesses are collecting huge amounts of data to gain an advantage in the market. One of the uses of the data they are collecting is tracking their customers behaviors and finding the patterns that may lead to them churning. This gives companies a lot of handy tools as where to spend on marketing campaigns, offers, service enhancements, etc.
+
+Usually this process is not straightforward and requires a lot of teams involved and cooperating, from the business executives who understand the problem and the needed outcomes, to IT specialists who store the data and maintain it, to data scientists who access the data, collect it from multiple places where it may reside, to engineers who deploy the models and maintain them in production with the help of data scientists and the latter should communicate the findings and results back to the business executives so they can make informed decisions.
+
+This full cycle is called CRISPDM (Cross-Industry Process for Data Mining), and it's widely used when applying Data Science to business problems. In this pattern, you will learn how to use this methodology in practice and apply it to a real-world scenario using IBM Watson Studio.
+
 # Links
 * [Demo Video on Youtube](https://youtu.be/13Y_AI1s9k8)
+* [Read more about CRISPDM](https://www.ibm.com/support/knowledgecenter/en/SS3RA7_15.0.0/com.ibm.spss.crispdm.help/crisp_overview.htm)
