@@ -15,7 +15,7 @@ Cognitive
 This journey will walk you through the full cycle of a data science project. You will begin by understanding the business perspective of the problem, here we used customer churn. Then, you will use the available dataset gain insights and build a predictive model for use on future data. You will deploy the model into production and use it to score on data collected from a user interface.
 
 # Author
-by [Heba El-Shimy](https://developer.ibm.com/code/community/advocates/heba.elshimy1)
+by [Heba El-Shimy](https://developer.ibm.com/code/community/advocates/heba.elshimy1) and [Scott D'Angelo](https://developer.ibm.com/code/community/advocates/scott.dangelo)
 
 # Code
 * https://github.com/IBM/customer-churn-prediction
