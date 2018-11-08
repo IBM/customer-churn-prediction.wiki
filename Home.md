@@ -44,8 +44,8 @@ When the reader has completed this journey, they will understand how to:
 1. Understand the business problem.
 2. Load the provided notebook into the Watson Studio platform.
 3. [Telco customer churn data set](https://community.watsonanalytics.com/wp-content/uploads/2015/03/WA_Fn-UseC_-Telco-Customer-Churn.csv) is loaded into the Jupyter Notebook.
-4. Decribe, analyze and visualize data in the notebook.
-5. Preprocess the data, build machine learning models and test them..
+4. Describe, analyze and visualize data in the notebook.
+5. Preprocess the data, build machine learning models and test them.
 6. Deploy a selected machine learning model into production.
 7. Interact and consume your model using a frontend application.
 
@@ -53,18 +53,18 @@ When the reader has completed this journey, they will understand how to:
 * [IBM Watson Studio](https://www.ibm.com/us-en/marketplace/data-science-experience): Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
 
 # Featured Technologies
-* [Jupyter Notebooks](http://jupyter.org/): An open-source web application that allows you to create and share documents that contain live code, equations, visualizations and explanatory text.
-* [Pandas](https://pandas.pydata.org/):  An open source library providing high-performance, easy-to-use data structures and data analysis tools for the Python programming language.
+* [Jupyter Notebooks](http://jupyter.org/): An open-source web application that allows you to create and share documents that contain live code, equations, visualizations, and explanatory text.
+* [Pandas](https://pandas.pydata.org/):  An open source library providing high-performance, easy-to-use data structures, and data analysis tools for the Python programming language.
 * [Seaborn](https://seaborn.pydata.org/): A Python data visualization library based on matplotlib. It provides a high-level interface for drawing attractive and informative statistical graphics.
 * [Scikit-Learn](http://scikit-learn.org/): Machine Learning in Python. Simple and efficient tools for data mining and data analysis.
-* [Watson Machine Learning Client](https://pypi.org/project/watson-machine-learning-client/): A library that allows to work with Watson Machine Learning service on [IBM Cloud](https://console.bluemix.net/catalog/services/machine-learning). Train, test and deploy your models as APIs for application development, share with colleagues using this python library.
+* [Watson Machine Learning Client](https://pypi.org/project/watson-machine-learning-client/): A library that allows working with Watson Machine Learning service on [IBM Cloud](https://console.bluemix.net/catalog/services/machine-learning). Train, test and deploy your models as APIs for application development, share with colleagues using this python library.
 * [NodeJS](https://nodejs.org/): A JavaScript runtime built on Chrome's V8 JavaScript engine, used for building full stack Javascript web applications.
 * [ExpressJS](https://expressjs.com/): A minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications.
 
 # Blog
-In today's world, all businesses are collecting huge amounts of data to gain an advantage in the market. One of the uses of the data they are collecting is tracking their customers behaviors and finding the patterns that may lead to them churning. This gives companies a lot of handy tools as where to spend on marketing campaigns, offers, service enhancements, etc.
+In today's world, all businesses are collecting vast amounts of data to gain an advantage in the market. One of the uses of the data they are collecting is tracking their customers' behaviors and finding the patterns that may lead to them churning. This gives companies a lot of handy tools as where to spend on marketing campaigns, offers, service enhancements, etc.
 
-Usually this process is not straightforward and requires a lot of teams involved and cooperating, from the business executives who understand the problem and the needed outcomes, to IT specialists who store the data and maintain it, to data scientists who access the data, collect it from multiple places where it may reside, to engineers who deploy the models and maintain them in production with the help of data scientists and the latter should communicate the findings and results back to the business executives so they can make informed decisions.
+Usually, this process is not straightforward and requires a lot of teams involved and cooperating. From the business executives who understand the problem and the needed outcomes, to IT specialists who store the data and maintain it, to data scientists who access the data, collect it from multiple places where it may reside, to engineers who deploy the models and maintain them in production with the help of data scientists and the latter should communicate the findings and results back to the business executives so they can make informed decisions.
 
 This full cycle is called CRISPDM (Cross-Industry Process for Data Mining), and it's widely used when applying Data Science to business problems. In this pattern, you will learn how to use this methodology in practice and apply it to a real-world scenario using IBM Watson Studio.
 
